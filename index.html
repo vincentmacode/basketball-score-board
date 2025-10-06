@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Score Counter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="score-display">
+            <h3>Home</h3>
+        <span class="score-value" id="home-score">0</span>
+            <div id="buttons">
+                    <button id="oneHome-btn" onclick="homeOne()">+1</button>
+                    <button id="twoHome-btn" onclick="homeTwo()">+2</button>
+                    <button id="threeHome-btn" onclick="homeThree()">+3</button>
+            </div>
+        </div> 
+
+        <!-- Timer Section -->
+        <div class="score-display" id="middle-display">
+                            <h1 id="timer">24</h1>
+        </div>
+           
+        <!-- Guest Score Section -->
+        <div class="score-display">
+            <h3>Guest</h3>
+            <span class="score-value" id="guest-score">0</span>
+                <div id="buttons">
+                    <button id="oneGuest-btn" onclick="guestOne()">+1</button>
+                    <button id="twoGuest-btn" onclick="guestTwo()">+2</button>
+                    <button id="threeGuest-btn" onclick="guestThree()">+3</button>
+                </div>
+
+        <!-- Reset Controls -->
+            <div id="reset-div">
+                <button id="reset-btn" onclick="resetScores()">Reset</button>
+                <button id="reset-btn" onclick="resetTimer()">Reset Timer</button>
+            </div>        
+        </div>              
+    </div>              
+</body>
+</html>
+                        
+            
+
+
