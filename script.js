@@ -10,37 +10,31 @@ let timerInterval;
 function homeOne() {
     countHome += 1;
     homeScoreEl.textContent = countHome;
-    console.log(countHome);
 }
 
 function homeTwo() {
     countHome += 2;
     homeScoreEl.textContent = countHome;
-    console.log(countHome);
 }
 
 function homeThree() {
     countHome += 3;
     homeScoreEl.textContent = countHome;
-    console.log(countHome);
 }
 
 function guestOne() {
     countGuest += 1;
     guestScoreEl.textContent = countGuest;
-    console.log(countGuest);
 }
 
 function guestTwo() {
     countGuest += 2;
     guestScoreEl.textContent = countGuest;
-    console.log(countGuest);
 }
 
 function guestThree() {
     countGuest += 3;
     guestScoreEl.textContent = countGuest;
-    console.log(countGuest);
 }
 
 function startTimer() {
