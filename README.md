@@ -7,10 +7,13 @@ A scoreboard for keeping track of a basketball game: Home and Guest scores, +1/+
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://calm-jelly-scoreboard.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://calm-jelly-scoreboard.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![The scoreboard with red digital numbers for Home, Guest and the shot clock on a blue panel](docs/screenshot.png)
+**▶ [Try it live at calm-jelly-scoreboard.netlify.app](https://calm-jelly-scoreboard.netlify.app/)**. There's nothing to install: open the link and start keeping score.
+
+[![The scoreboard with red digital numbers for Home, Guest and the shot clock on a blue panel](docs/screenshot.png)](https://calm-jelly-scoreboard.netlify.app/)
 
 ---
 
@@ -115,9 +118,11 @@ basketball-score-board/
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://calm-jelly-scoreboard.netlify.app/>.
+
 The app is fully static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages.
 
-**GitHub Pages:**
+**To host your own copy on GitHub Pages:**
 
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
